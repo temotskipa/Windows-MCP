@@ -8,7 +8,7 @@
   <a href="https://github.com/CursorTouch/Windows-MCP/blob/main/LICENSE.md">
     <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
   </a>
-  <img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="Python">
+  <img src="https://img.shields.io/badge/python-3.15%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/platform-Windows%2010–11-blue" alt="Platform: Windows 10 and 11">
   <img src="https://img.shields.io/github/last-commit/CursorTouch/Windows-MCP" alt="Last Commit">
   <a href="https://pepy.tech/projects/windows-mcp">
@@ -41,7 +41,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 - Windows 10
 - Windows 11
 
-The current package requires Python 3.14+, which [supports Windows 10 and newer](https://docs.python.org/3.14/using/windows.html#supported-versions). Earlier Windows versions are not supported by the current installation.
+The current package requires Python 3.15+, which [supports Windows 10 and newer](https://docs.python.org/3.15/using/windows.html#supported-versions). Earlier Windows versions are not supported by the current installation.
 
 ## 🎥 Demos
 
@@ -78,7 +78,7 @@ The current package requires Python 3.14+, which [supports Windows 10 and newer]
 
 ### Prerequisites
 
-- Python 3.14+
+- Python 3.15+
 - UV (Package Manager) from Astral, install with `pip install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`
 - The `App` tool resolves localized Start Menu display names as well as internal app names; an English Windows display language is not required.
 

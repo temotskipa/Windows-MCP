@@ -8,7 +8,7 @@
   <a href="https://github.com/CursorTouch/Windows-MCP/blob/main/LICENSE.md">
     <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
   </a>
-  <img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="Python">
+  <img src="https://img.shields.io/badge/python-3.15%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/platform-Windows%2010–11-blue" alt="Platform: Windows 10 and 11">
   <img src="https://img.shields.io/github/last-commit/CursorTouch/Windows-MCP" alt="Last Commit">
   <a href="https://pepy.tech/projects/windows-mcp">
@@ -43,7 +43,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 - Windows 10
 - Windows 11
 
-現在のパッケージには Python 3.14 以降が必要です。Python 3.14 は [Windows 10 以降をサポートしています](https://docs.python.org/3.14/using/windows.html#supported-versions)。それより前のバージョンの Windows は、現在のインストールではサポートされていません。
+現在のパッケージには Python 3.15 以降が必要です。Python 3.15 は [Windows 10 以降をサポートしています](https://docs.python.org/3.15/using/windows.html#supported-versions)。それより前のバージョンの Windows は、現在のインストールではサポートされていません。
 
 ## 🎥 デモ
 
@@ -80,7 +80,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 
 ### 前提条件
 
-- Python 3.14 以降
+- Python 3.15 以降
 - Astral の UV (パッケージ マネージャー)。`pip install uv` または `curl -LsSf https://astral.sh/uv/install.sh | sh` でインストールします。
 - `App` ツールは、ローカライズされたスタート メニューの表示名と内部のアプリ名の両方を解決します。Windows の表示言語が英語である必要はありません。
 

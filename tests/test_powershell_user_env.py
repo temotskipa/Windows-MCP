@@ -30,7 +30,8 @@ def few_variables(monkeypatch):
     ["ProgramData", "ProgramFiles", "ProgramFiles(x86)", "CommonProgramFiles", "PUBLIC", "windir"],
 )
 def test_missing_folder_variables_are_filled_in(few_variables, name):
-    assert os.path.isdir(service._prepare_env()[name])
+    env = {key.upper(): value for key, value in service._prepare_env().items()}
+    assert os.path.isdir(env[name.upper()])
 
 
 def test_a_command_sees_them(few_variables):

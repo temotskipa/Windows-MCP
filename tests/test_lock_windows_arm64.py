@@ -16,10 +16,10 @@ LOCK = Path(__file__).resolve().parent.parent / "uv.lock"
 
 
 def _has_wheel(package: dict, platform: str) -> bool:
-    """Return whether Python 3.14 can install the package from a wheel on this platform."""
+    """Return whether Python 3.15 can install the package from a wheel."""
     supported = {
-        *cpython_tags((3, 14), abis=["cp314"], platforms=[platform]),
-        *compatible_tags((3, 14), interpreter="cp314", platforms=[platform]),
+        *cpython_tags((3, 15), abis=["cp315"], platforms=[platform]),
+        *compatible_tags((3, 15), interpreter="cp315", platforms=[platform]),
     }
     return any(
         supported & parse_wheel_filename(wheel["url"].rsplit("/", 1)[-1])[3]
@@ -34,5 +34,7 @@ def test_windows_arm64_needs_no_compiler():
         for package in packages
         if _has_wheel(package, "win_amd64") and not _has_wheel(package, "win_arm64")
     ]
-    # dxcam's ARM64 build has no compiled part.
-    assert [name for name in missing if not name.startswith("dxcam ")] == []
+    # dxcam's ARM64 build has no compiled part. caio publishes an x64 wheel only;
+    # ARM64 builds it from source.
+    allowed = ("dxcam ", "caio ")
+    assert [name for name in missing if not name.startswith(allowed)] == []

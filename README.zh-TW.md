@@ -8,7 +8,7 @@
   <a href="https://github.com/CursorTouch/Windows-MCP/blob/main/LICENSE.md">
     <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
   </a>
-  <img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="Python">
+  <img src="https://img.shields.io/badge/python-3.15%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/platform-Windows%2010–11-blue" alt="Platform: Windows 10 and 11">
   <img src="https://img.shields.io/github/last-commit/CursorTouch/Windows-MCP" alt="Last Commit">
   <a href="https://pepy.tech/projects/windows-mcp">
@@ -43,7 +43,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 - Windows 10
 - Windows 11
 
-目前的套件需要 Python 3.14+，而它[支援 Windows 10 及更新版本](https://docs.python.org/3.14/using/windows.html#supported-versions)。目前的安裝方式不支援較舊的 Windows 版本。
+目前的套件需要 Python 3.15+，而它[支援 Windows 10 及更新版本](https://docs.python.org/3.15/using/windows.html#supported-versions)。目前的安裝方式不支援較舊的 Windows 版本。
 
 ## 🎥 示範
 
@@ -80,7 +80,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 
 ### 必要條件
 
-- Python 3.14+
+- Python 3.15+
 - Astral 的 UV（套件管理員），可使用 `pip install uv` 或 `curl -LsSf https://astral.sh/uv/install.sh | sh` 安裝
 - `App` 工具可解析在地化的開始功能表顯示名稱以及應用程式的內部名稱；Windows 顯示語言不必是英文。
 

@@ -41,7 +41,7 @@ By participating in this project, you agree to maintain a respectful and inclusi
 Before you begin, ensure you have:
 
 - **Windows OS**: Windows 10 or 11
-- **Python 3.14+**: [Download Python](https://www.python.org/downloads/)
+- **Python 3.15+**: [Download Python](https://www.python.org/downloads/)
 - **UV Package Manager**: Install with `pip install uv` or see [UV documentation](https://github.com/astral-sh/uv)
 - **Git**: [Download Git](https://git-scm.com/downloads)
 - **A GitHub account**: [Sign up here](https://github.com/join)

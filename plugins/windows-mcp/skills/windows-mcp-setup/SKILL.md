@@ -9,7 +9,7 @@ description: >
 
 # Windows-MCP setup
 
-Requires **Windows 10/11** and **Python 3.14+**. Package manager: **UV** (`pip install uv` or Astral's install script).
+Requires **Windows 10/11** and **Python 3.15+**. Package manager: **UV** (`pip install uv` or Astral's install script).
 
 ## Run the server
 

@@ -8,7 +8,7 @@
   <a href="https://github.com/CursorTouch/Windows-MCP/blob/main/LICENSE.md">
     <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
   </a>
-  <img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="Python">
+  <img src="https://img.shields.io/badge/python-3.15%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/platform-Windows%2010–11-blue" alt="Platform: Windows 10 and 11">
   <img src="https://img.shields.io/github/last-commit/CursorTouch/Windows-MCP" alt="Last Commit">
   <a href="https://pepy.tech/projects/windows-mcp">
@@ -43,7 +43,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 - Windows 10
 - Windows 11
 
-แพ็กเกจปัจจุบันต้องใช้ Python 3.14+ ซึ่ง [รองรับ Windows 10 ขึ้นไป](https://docs.python.org/3.14/using/windows.html#supported-versions) การติดตั้งแบบปัจจุบันไม่รองรับ Windows รุ่นก่อนหน้านั้น
+แพ็กเกจปัจจุบันต้องใช้ Python 3.15+ ซึ่ง [รองรับ Windows 10 ขึ้นไป](https://docs.python.org/3.15/using/windows.html#supported-versions) การติดตั้งแบบปัจจุบันไม่รองรับ Windows รุ่นก่อนหน้านั้น
 
 ## 🎥 วิดีโอสาธิต
 
@@ -80,7 +80,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 
 ### สิ่งที่ต้องมีก่อน
 
-- Python 3.14+
+- Python 3.15+
 - UV (ตัวจัดการแพ็กเกจ) จาก Astral ติดตั้งด้วย `pip install uv` หรือ `curl -LsSf https://astral.sh/uv/install.sh | sh`
 - เครื่องมือ `App` ค้นหาได้ทั้งชื่อที่แสดงในเมนู Start ตามภาษาของเครื่องและชื่อภายในของแอป จึงไม่จำเป็นต้องตั้งภาษาที่ใช้แสดงผลของ Windows เป็นภาษาอังกฤษ
 

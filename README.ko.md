@@ -8,7 +8,7 @@
   <a href="https://github.com/CursorTouch/Windows-MCP/blob/main/LICENSE.md">
     <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
   </a>
-  <img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="Python">
+  <img src="https://img.shields.io/badge/python-3.15%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/platform-Windows%2010–11-blue" alt="Platform: Windows 10 and 11">
   <img src="https://img.shields.io/github/last-commit/CursorTouch/Windows-MCP" alt="Last Commit">
   <a href="https://pepy.tech/projects/windows-mcp">
@@ -43,7 +43,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 - Windows 10
 - Windows 11
 
-현재 패키지에는 Python 3.14+가 필요하며, Python 3.14는 [Windows 10 이상을 지원합니다](https://docs.python.org/3.14/using/windows.html#supported-versions). 그보다 이전 버전의 Windows는 현재 설치 방식에서 지원되지 않습니다.
+현재 패키지에는 Python 3.15+가 필요하며, Python 3.15는 [Windows 10 이상을 지원합니다](https://docs.python.org/3.15/using/windows.html#supported-versions). 그보다 이전 버전의 Windows는 현재 설치 방식에서 지원되지 않습니다.
 
 ## 🎥 데모
 
@@ -80,7 +80,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 
 ### 필수 구성 요소
 
-- Python 3.14+
+- Python 3.15+
 - Astral의 UV(패키지 관리자). `pip install uv` 또는 `curl -LsSf https://astral.sh/uv/install.sh | sh`로 설치합니다.
 - `App` 도구는 내부 앱 이름뿐 아니라 지역화된 시작 메뉴 표시 이름도 확인하므로, Windows 표시 언어가 영어일 필요는 없습니다.
 

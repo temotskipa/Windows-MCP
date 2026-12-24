@@ -31,7 +31,7 @@ uv run --extra dev pytest         # Run all tests
 uv run --extra dev pytest tests/test_desktop_views.py  # Run a single test file
 ```
 
-**Package manager**: UV (not pip). **Python**: 3.14+. **Build backend**: setuptools.
+**Package manager**: UV (not pip). **Python**: 3.15+. **Build backend**: setuptools.
 
 ## Architecture
 
@@ -68,7 +68,7 @@ The codebase follows a layered service architecture under `src/windows_mcp/`:
 - Mouse/keyboard input uses UIA (same coordinate space as BoundingRectangle; no DPI mismatch)
 - Screenshot is the preferred fast visual-context tool; Snapshot is the heavier path for UI element ids and DOM extraction
 - Browser detection (Chrome, Edge, Firefox, Brave, Comet, Opera, Vivaldi) triggers special DOM extraction mode in Snapshot
-- Fuzzy string matching (`thefuzz`) is used for element name matching
+- Fuzzy string matching (`rapidfuzz`) is used for element name matching
 - UI element fetching has retry logic (`THREAD_MAX_RETRIES=3` in tree service)
 - The server supports stdio, SSE, and streamable HTTP transports
 

@@ -8,7 +8,7 @@
   <a href="https://github.com/CursorTouch/Windows-MCP/blob/main/LICENSE.md">
     <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
   </a>
-  <img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="Python">
+  <img src="https://img.shields.io/badge/python-3.15%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/platform-Windows%2010–11-blue" alt="Platform: Windows 10 and 11">
   <img src="https://img.shields.io/github/last-commit/CursorTouch/Windows-MCP" alt="Last Commit">
   <a href="https://pepy.tech/projects/windows-mcp">
@@ -43,7 +43,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 - Windows 10
 - Windows 11
 
-当前版本的软件包需要 Python 3.14+，而 Python 3.14 [支持 Windows 10 及更高版本](https://docs.python.org/3.14/using/windows.html#supported-versions)。当前安装方式不支持更早的 Windows 版本。
+当前版本的软件包需要 Python 3.15+，而 Python 3.15 [支持 Windows 10 及更高版本](https://docs.python.org/3.15/using/windows.html#supported-versions)。当前安装方式不支持更早的 Windows 版本。
 
 ## 🎥 演示
 
@@ -80,7 +80,7 @@ mcp-name: io.github.CursorTouch/Windows-MCP
 
 ### 先决条件
 
-- Python 3.14+
+- Python 3.15+
 - 来自 Astral 的 UV（包管理器），可通过 `pip install uv` 或 `curl -LsSf https://astral.sh/uv/install.sh | sh` 安装
 - `App` 工具既能解析本地化的开始菜单显示名称，也能解析应用的内部名称；不要求 Windows 显示语言为英语。
 

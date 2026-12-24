@@ -45,7 +45,8 @@ from itertools import pairwise
 from locale import getpreferredencoding
 from typing import Literal
 from markdownify import MarkdownConverter
-from fuzzywuzzy import process
+from rapidfuzz import fuzz, process
+from rapidfuzz.utils import default_process
 from time import sleep, time, perf_counter
 from psutil import Process, pid_exists
 from win32com.shell import shell, shellcon
@@ -65,6 +66,31 @@ import codecs
 import re
 import os
 import io
+
+_LATIN1_DROP = {code: None for code in range(128, 256)}
+
+
+def _similar_names(query: str, choices: list[str]) -> list[str]:
+    """Return up to three choices close to *query*, using the previous matcher.
+
+    RapidFuzz's default processor keeps characters that the old matcher stripped
+    from Latin-1, and its raw WRatio scores then fall under the cutoff of 70.
+    """
+
+    def prepare(value: str) -> str:
+        return default_process(str(value).translate(_LATIN1_DROP)) or ""
+
+    prepared = [prepare(choice) for choice in choices]
+    matches = process.extract(
+        prepare(query),
+        prepared,
+        scorer=fuzz.WRatio,
+        processor=None,
+        score_cutoff=70,
+        limit=3,
+    )
+    return [choices[index] for _, _, index in matches]
+
 
 logger = logging.getLogger(__name__)
 logger.setLevel(logging.INFO)
@@ -795,11 +821,9 @@ class Desktop:
         if window is None:
             titles = [window.name for window in window_list]
             message = f"Application {name.title()} not found."
-            similar = process.extractBests(
-                name, list(dict.fromkeys(titles)), score_cutoff=70, limit=3
-            )
+            similar = _similar_names(name, list(dict.fromkeys(titles)))
             if similar:
-                listed = ", ".join(f"'{window_title}'" for window_title, _ in similar)
+                listed = ", ".join(f"'{window_title}'" for window_title in similar)
                 message += f" Similar windows: {repair_surrogates(listed)}."
             return None, message + self._host_windows_suffix()
         return window, ""
@@ -1010,9 +1034,9 @@ class Desktop:
         app_name = find_app_name(name, apps_map)
         if app_name is None:
             message = f"{name.title()} not found in start menu."
-            similar = process.extractBests(name, list(apps_map), score_cutoff=70, limit=3)
+            similar = _similar_names(name, list(apps_map))
             if similar:
-                message += f" Similar names: {', '.join(app for app, _ in similar)}."
+                message += f" Similar names: {', '.join(similar)}."
             return (message, 1, 0)
         appid = apps_map.get(app_name)
         if appid is None:
